@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email Us | Rohani Study Point</title>
+<meta name="description" content="Rohani Study Point: coaching for classes 1 to 12, all subjects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+<section class="ruled pt-36 pb-20 md:pt-44">
+  <div class="max-w-7xl mx-auto px-5 md:px-10 pl-10 md:pl-24">
+    <h1 class="hero-title"><span><i>Email</i></span><span><i>Us</i></span></h1>
+    <p class="fade-in mt-8 text-xl bg-white/80 inline-block" data-fill="email"></p>
+  </div>
+</section>
+<section class="py-20 md:py-28">
+  <div class="max-w-3xl mx-auto px-5 md:px-10">
+    <form id="mailForm" class="reveal space-y-7">
+      <div><label class="lbl" for="en">Your name</label><input class="field" id="en" name="name" required></div>
+      <div><label class="lbl" for="es">Subject</label><input class="field" id="es" name="subject" required></div>
+      <div><label class="lbl" for="em">Message</label><textarea class="field" id="em" name="message" rows="5" required></textarea></div>
+      <button class="btn" type="submit"><span>Open in email app</span></button>
+    </form>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="script.js"></script>
+</body>
+</html>
